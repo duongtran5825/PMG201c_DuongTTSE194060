@@ -47,83 +47,85 @@ Provide at least three main project milestones that will be used to mark project
 
 #### Request 1: Project narrative charter statement
 
-Project Name: 
+Project Name: Read Every Day
 
 Purpose & Reasons: 
+* Purpose: To promote reading habits and culture among teenagers and young adults aged 13–22 nationwide.
+* Reasons: To respond to the alarming trend of declining reading time caused by the explosion of social media and short videos.
 
-Scope: 
+Scope: The 6-month campaign includes producing a series of 12 viral short videos on TikTok/YouTube/Instagram with youth KOLs/influencers, organizing an online book review competition, building the "Viet Books" social media community, and coordinating with 500 high schools and universities nationwide to implement reading corners.
 
-Time: 
+Time: The project duration is set for exactly 6 months.
 
-Cost: 
+Cost: The total budget is VND 1.8 billion, sourced from the state cultural career source and must not be exceeded.
 
-Quality: 
+Quality: The project must comply with state cultural standards and achieve success indicators including high video view counts, active participation across 500 schools, and a measurable increase in reading time among the surveyed target group.
 
 #### Request 2: Project Objectives and Success Criteria
 
 Objective 1:
-* Indicator: 
-* Measured By: 
-* When: 
-* Method: 
+* Indicator: Total video views.
+* Measured By: Project Manager, Content Production Group.
+* When: Monthly in 6 months campaign.
+* Method: Dashboard analytics from TikTok, YouTube, and Instagram.
 
 Objective 2:
-* Indicator: 
-* Measured By: 
-* When: 
-* Method: 
+* Indicator: The number of participating schools
+* Measured By: Project Manager.
+* When: Monthly in 6 months campaign.
+* Method: School registration and participation tracking system.
 
 #### Request 3: Communication Plan
 
 Stakeholder 1 (Project-Internal):
-* Information: 
-* Purpose: 
-* Frequency: 
-* Method / Format: 
-* Person Responsible: 
+* Information: Project progress, task updates, and budget tracking.
+* Purpose: To align the team and solve issues quickly.
+* Frequency: Weekly.
+* Method / Format: Team meetings and email reports.
+* Person Responsible: Project Manager.
 
 Stakeholder 2 (Organisation-Internal):
-* Information: 
-* Purpose: 
-* Frequency: 
-* Method / Format: 
-* Person Responsible: 
+* Information: Monthly milestone reports, major risks, and resource requests.
+* Purpose: To inform leadership and get approvals.
+* Frequency: Monthly.
+* Method / Format: Executive report and formal meetings.
+* Person Responsible: Project Manager (reporting to Organization Leadership).
 
 Stakeholder 3 (External):
-* Information: 
-* Purpose: 
-* Frequency: 
-* Method / Format: 
-* Person Responsible: 
+* Information: Project deliverables schedule, requirements, and feedback updates.
+* Purpose: To maintain good collaboration and meet expectations.
+* Frequency: Bi-weekly / As needed.
+* Method / Format: Email updates and coordination calls.
+* Person Responsible: Corporate Relations Lead & Project Manager.
 
 #### Request 4: Milestone and Activity Sequencing
 
 Project Milestones:
-1. 
-2. 
-3. 
+1. Milestone 1: Campaign Planning & Resource Allocation Completed (Month 1)
+2. Milestone 2: Content Production, Partner Onboarding & School Network Setup Completed (Month 3)
+3. Milestone 3: Campaign Execution, Evaluation & Final Handover Completed (Month 6)
 
-Chosen Milestone: 
+Chosen Milestone: Milestone 2: Content Production, Partner Onboarding & School Network Setup Completed
 
 Activities:
-1. 
-2. 
-3. 
-4. 
-5. 
-6. 
-7. 
-8. 
-9. 
-10. 
+1. Finalize campaign communication strategy and content guidelines.
+2. Secure official approval and budget allocation from the Authority of Publication.
+3. Contract executing communication agency and video production group.
+4. Partner with Kim Dong Publishing House for book review guidelines and prize sponsorship.
+5. Produce and finalize the series of 12 viral short videos with youth KOLs.
+6. Build and launch the "Viet Books" social media community platforms.
+7. Coordinate with 500 high schools and universities to establish reading corners.
+8. Launch the online book review competition across digital channels.
+9. Monitor initial video views, engagement, and school participation rates.
+10. Conduct a mid-term review meeting with project stakeholders.
 
 Relationships:
-* Act 2 depends on Act 1 -> 
-* Act 3 depends on Act 2 -> 
-* Act 4 depends on Act 1 -> 
-* Act 5 depends on Act 1 -> 
-* Act 6 depends on Act 1 -> 
-* Act 7 depends on Act 3 -> 
-* Act 8 depends on Act 7 -> 
-* Act 9 depends on Act 7 -> 
-* Act 10 depends on Acts 7, 8, 9 -> 
+* Act 2 depends on Act 1 -> FS (Finish-to-Start)
+* Act 3 depends on Act 2 -> FS (Finish-to-Start)
+* Act 4 depends on Act 1 -> FS (Finish-to-Start)
+* Act 5 depends on Act 3 -> FS (Finish-to-Start)
+* Act 6 depends on Act 1 -> FS (Finish-to-Start)
+* Act 7 depends on Act 2 -> FS (Finish-to-Start)
+* Act 8 depends on Act 5 and Act 6 -> FS (Finish-to-Start)
+* Act 9 depends on Act 7 and Act 8 -> SS (Start-to-Start, monitoring starts as campaigns launch)
+* Act 10 depends on Act 9 -> FS (Finish-to-Start)
